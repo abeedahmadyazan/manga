@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:31:57.173288+00:00",
+  "updated_at": "2026-12-13T11:37:35.295274+00:00",
   "count": 50,
   "items": [
     {
@@ -101,16 +101,16 @@
       "status": "completed"
     },
     {
-      "id": "a1c7c817-4e59-43b7-9365-09675a149a6f",
-      "title": "ون بيس",
-      "cover": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/5d86f87d-c96b-492b-a184-1aa775b3a1a3.jpg.256.jpg",
+      "id": "e18fe8c6-f6dc-4f05-8462-7b2083ff9a6c",
+      "title": "يوميات الصيدلة",
+      "cover": "https://uploads.mangadex.org/covers/e18fe8c6-f6dc-4f05-8462-7b2083ff9a6c/530a4ffb-87cb-4156-bdeb-61670532e20f.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
     },
     {
-      "id": "e18fe8c6-f6dc-4f05-8462-7b2083ff9a6c",
-      "title": "يوميات الصيدلة",
-      "cover": "https://uploads.mangadex.org/covers/e18fe8c6-f6dc-4f05-8462-7b2083ff9a6c/530a4ffb-87cb-4156-bdeb-61670532e20f.jpg.256.jpg",
+      "id": "a1c7c817-4e59-43b7-9365-09675a149a6f",
+      "title": "ون بيس",
+      "cover": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/5d86f87d-c96b-492b-a184-1aa775b3a1a3.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
     },

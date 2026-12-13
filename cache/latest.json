@@ -1,13 +1,69 @@
 {
-  "updated_at": "2026-12-12T21:31:57.173288+00:00",
+  "updated_at": "2026-12-13T11:37:35.295274+00:00",
   "count": 50,
   "items": [
+    {
+      "id": "1693697a-783c-4d3c-a2d3-dc069e137a23",
+      "title": "I Have No Home",
+      "cover": "https://uploads.mangadex.org/covers/1693697a-783c-4d3c-a2d3-dc069e137a23/bc55de2a-47dd-41cb-9338-75b3f0650a69.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
+    },
+    {
+      "id": "0a580438-bc72-4503-940b-12a5da881b56",
+      "title": "أنتِ زهرة الحظ",
+      "cover": "https://uploads.mangadex.org/covers/0a580438-bc72-4503-940b-12a5da881b56/212957c6-e35e-4746-9e89-0e22f451e77a.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
+    },
+    {
+      "id": "d4ad9513-115e-477f-b366-d27b440261b2",
+      "title": "Dragon Ball AF (Young Jijii)",
+      "cover": "https://uploads.mangadex.org/covers/d4ad9513-115e-477f-b366-d27b440261b2/1b1defc7-2c6e-4829-885c-b0487b810ac3.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "843c31ff-d390-4199-bc3b-94b0dfc63632",
+      "title": "Baki Side Story: Retsu Kaioh Doesn't Mind Even If It's in Another World",
+      "cover": "https://uploads.mangadex.org/covers/843c31ff-d390-4199-bc3b-94b0dfc63632/8c595247-b0d2-41ac-9484-11a0e11cd967.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "1d9fad4e-b81a-4498-8cce-e5ddfb1e4f03",
+      "title": "موريارتي المخلص لوطنه",
+      "cover": "https://uploads.mangadex.org/covers/1d9fad4e-b81a-4498-8cce-e5ddfb1e4f03/f93a39cf-8ad1-41d0-a1e9-ded7a19316ee.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "077812bd-6ee9-4756-a508-9148b254661e",
+      "title": "I Reincarnated as a Mob Villain in a Game and Decided to Become the Final Boss. But for Some Reason, Everyone Thinks I'm the Best King Ever - Can Someone Please Tell Me Why?!",
+      "cover": "https://uploads.mangadex.org/covers/077812bd-6ee9-4756-a508-9148b254661e/61c732b8-1f6c-43df-a5a2-5cd30310677e.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
     {
       "id": "d78db808-93f7-498d-9368-e5767fd85057",
       "title": "Class 2-B Hero Destroyerz",
       "cover": "https://uploads.mangadex.org/covers/d78db808-93f7-498d-9368-e5767fd85057/65e516ed-7750-49fc-8af4-1ab88b129323.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
+    },
+    {
+      "id": "f6ce20ca-73c3-4fdd-9367-e2901fca780e",
+      "title": "ويلات الزمان",
+      "cover": "https://uploads.mangadex.org/covers/f6ce20ca-73c3-4fdd-9367-e2901fca780e/fbf55840-15be-4ebd-86fc-4af2fa0368f7.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "450e11bc-d2a1-4845-af62-e9bbf5a0acf7",
+      "title": "Arknights: Prelude Suite: Old Wounds",
+      "cover": "https://uploads.mangadex.org/covers/450e11bc-d2a1-4845-af62-e9bbf5a0acf7/97bacc60-a70c-4604-8bfa-90d29e57b07a.png.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
     },
     {
       "id": "5de941bb-4d52-4894-97d5-820d94ca6ff9",
@@ -115,32 +171,11 @@
       "status": "completed"
     },
     {
-      "id": "0a580438-bc72-4503-940b-12a5da881b56",
-      "title": "أنتِ زهرة الحظ",
-      "cover": "https://uploads.mangadex.org/covers/0a580438-bc72-4503-940b-12a5da881b56/212957c6-e35e-4746-9e89-0e22f451e77a.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "completed"
-    },
-    {
-      "id": "077812bd-6ee9-4756-a508-9148b254661e",
-      "title": "I Reincarnated as a Mob Villain in a Game and Decided to Become the Final Boss. But for Some Reason, Everyone Thinks I'm the Best King Ever - Can Someone Please Tell Me Why?!",
-      "cover": "https://uploads.mangadex.org/covers/077812bd-6ee9-4756-a508-9148b254661e/61c732b8-1f6c-43df-a5a2-5cd30310677e.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
       "id": "30f3ac69-21b6-45ad-a110-d011b7aaadaa",
       "title": "Fly Me to The Moon",
       "cover": "https://uploads.mangadex.org/covers/30f3ac69-21b6-45ad-a110-d011b7aaadaa/dec4d1c5-d2e0-4cdd-b4e2-c8243c9f4341.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
-    },
-    {
-      "id": "1693697a-783c-4d3c-a2d3-dc069e137a23",
-      "title": "I Have No Home",
-      "cover": "https://uploads.mangadex.org/covers/1693697a-783c-4d3c-a2d3-dc069e137a23/bc55de2a-47dd-41cb-9338-75b3f0650a69.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "completed"
     },
     {
       "id": "c4ca02fb-8378-433b-8049-fbbea5d25cba",
@@ -314,41 +349,6 @@
       "id": "a1c7c817-4e59-43b7-9365-09675a149a6f",
       "title": "ون بيس",
       "cover": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/5d86f87d-c96b-492b-a184-1aa775b3a1a3.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "61889f95-60b7-4406-a5db-b256d2a742ae",
-      "title": "Bungou Stray Dogs: The Day I Picked Up Dazai",
-      "cover": "https://uploads.mangadex.org/covers/61889f95-60b7-4406-a5db-b256d2a742ae/ad5d7cc6-4cc7-495c-9920-55b5f12b8c49.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "8e95570e-93a7-494d-8e83-bd755e3b631d",
-      "title": "Fragments of the Layered City",
-      "cover": "https://uploads.mangadex.org/covers/8e95570e-93a7-494d-8e83-bd755e3b631d/cffb96dc-36e9-48b3-9570-9f99b7d6f2fc.png.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "b41bef1e-7df9-4255-bd82-ecf570fec566",
-      "title": "The New Gate",
-      "cover": "https://uploads.mangadex.org/covers/b41bef1e-7df9-4255-bd82-ecf570fec566/73ebbea7-545e-4a8c-82f4-d75f2e89a280.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "05c2917a-e0a4-4c55-abac-8be0f8b213e4",
-      "title": "ميتم المروض",
-      "cover": "https://uploads.mangadex.org/covers/05c2917a-e0a4-4c55-abac-8be0f8b213e4/e6d99b5d-1c4e-4a07-b59c-5095d74fcada.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "fffbfac3-b7ad-41ee-9581-b4d90ecec941",
-      "title": "Grand Blue Dreaming",
-      "cover": "https://uploads.mangadex.org/covers/fffbfac3-b7ad-41ee-9581-b4d90ecec941/b6842627-f562-43e1-9f67-148abcf11310.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
     }
