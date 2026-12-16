@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T00:29:08.130100+00:00",
+  "updated_at": "2026-12-16T01:53:30.673196+00:00",
   "count": 50,
   "items": [
     {
@@ -164,16 +164,16 @@
       "status": "ongoing"
     },
     {
-      "id": "9a414441-bbad-43f1-a3a7-dc262ca790a3",
-      "title": "دیدگاه خواننده‌ی همه‌چی‌دون",
-      "cover": "https://uploads.mangadex.org/covers/9a414441-bbad-43f1-a3a7-dc262ca790a3/be18dc9a-7f1c-4ca5-b318-ffff2d7d58c3.jpg.256.jpg",
+      "id": "5f64d517-c4ea-40c0-a463-fcc069d39d3b",
+      "title": "I Got a New Skill Every Time I Was Exiled, and After 100 Different Worlds, I Was Unmatched",
+      "cover": "https://uploads.mangadex.org/covers/5f64d517-c4ea-40c0-a463-fcc069d39d3b/6f6c4aaa-5c8b-4ef3-bdc7-30015de55663.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
     },
     {
-      "id": "5f64d517-c4ea-40c0-a463-fcc069d39d3b",
-      "title": "I Got a New Skill Every Time I Was Exiled, and After 100 Different Worlds, I Was Unmatched",
-      "cover": "https://uploads.mangadex.org/covers/5f64d517-c4ea-40c0-a463-fcc069d39d3b/6f6c4aaa-5c8b-4ef3-bdc7-30015de55663.jpg.256.jpg",
+      "id": "9a414441-bbad-43f1-a3a7-dc262ca790a3",
+      "title": "دیدگاه خواننده‌ی همه‌چی‌دون",
+      "cover": "https://uploads.mangadex.org/covers/9a414441-bbad-43f1-a3a7-dc262ca790a3/be18dc9a-7f1c-4ca5-b318-ffff2d7d58c3.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
     },
@@ -332,6 +332,13 @@
       "status": "completed"
     },
     {
+      "id": "1044287a-73df-48d0-b0b2-5327f32dd651",
+      "title": "JoJo's Bizarre Adventure: Part 7–Steel Ball Run - Digital Colored Comics",
+      "cover": "https://uploads.mangadex.org/covers/1044287a-73df-48d0-b0b2-5327f32dd651/92e82cbb-de1e-47f0-a3ae-22f480a59994.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
+    },
+    {
       "id": "61830b36-1712-4b7b-9421-f671e9ced6d3",
       "title": "تَعَلُم حب زميلتي القططية",
       "cover": "https://uploads.mangadex.org/covers/61830b36-1712-4b7b-9421-f671e9ced6d3/ce6d27a5-a1bb-42e0-96a9-c1405964d39d.jpg.256.jpg",
@@ -344,13 +351,6 @@
       "cover": "https://uploads.mangadex.org/covers/4f3bcae4-2d96-4c9d-932c-90181d9c873e/c7a7101a-8e22-442b-a1db-55ba9ef5b1ab.jpg.256.jpg",
       "source": "mangadex",
       "status": "completed"
-    },
-    {
-      "id": "96471a2c-59f3-4a08-be7d-640bc0c022a4",
-      "title": "May I Ask for One Final Thing?",
-      "cover": "https://uploads.mangadex.org/covers/96471a2c-59f3-4a08-be7d-640bc0c022a4/149f1fd9-59d6-4267-8ead-f6c7859945b5.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
     }
   ]
 }
