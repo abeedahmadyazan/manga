@@ -1,50 +1,7 @@
 {
-  "updated_at": "2026-12-24T04:54:29.066806+00:00",
+  "updated_at": "2026-12-24T13:13:32.193423+00:00",
   "manga": "one-piece",
-  "latest_chapter": 1202,
-  "chapters": {
-    "1200": {
-      "pages": [
-        "cache/chapters/1200/page-001.webp",
-        "cache/chapters/1200/page-002.webp",
-        "cache/chapters/1200/page-003.webp",
-        "cache/chapters/1200/page-004.webp",
-        "cache/chapters/1200/page-005.webp",
-        "cache/chapters/1200/page-006.webp",
-        "cache/chapters/1200/page-007.webp",
-        "cache/chapters/1200/page-008.webp",
-        "cache/chapters/1200/page-009.webp",
-        "cache/chapters/1200/page-010.webp",
-        "cache/chapters/1200/page-011.webp",
-        "cache/chapters/1200/page-012.webp",
-        "cache/chapters/1200/page-013.webp",
-        "cache/chapters/1200/page-014.webp",
-        "cache/chapters/1200/page-015.webp",
-        "cache/chapters/1200/page-016.webp",
-        "cache/chapters/1200/page-017.webp"
-      ],
-      "source": "3asq-cdn",
-      "cached_at": "2026-12-24T04:52:16.877349+00:00"
-    },
-    "1198": {
-      "pages": [
-        "cache/chapters/1198/page-001.webp",
-        "cache/chapters/1198/page-002.webp",
-        "cache/chapters/1198/page-003.webp",
-        "cache/chapters/1198/page-004.webp",
-        "cache/chapters/1198/page-005.webp",
-        "cache/chapters/1198/page-006.webp",
-        "cache/chapters/1198/page-007.webp",
-        "cache/chapters/1198/page-008.webp",
-        "cache/chapters/1198/page-009.webp",
-        "cache/chapters/1198/page-010.webp",
-        "cache/chapters/1198/page-011.webp",
-        "cache/chapters/1198/page-012.webp",
-        "cache/chapters/1198/page-013.webp"
-      ],
-      "source": "3asq-cdn",
-      "cached_at": "2026-12-24T04:53:10.478520+00:00"
-    }
-  },
-  "note": "Latest 10 chapters cached. Older chapters via MangaDex/3asq live."
+  "latest_chapter": null,
+  "chapters": {},
+  "note": "cache update failed"
 }
