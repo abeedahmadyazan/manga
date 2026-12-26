@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-26T04:32:59.549625+00:00",
+  "updated_at": "2026-12-26T12:25:05.995212+00:00",
   "count": 50,
   "items": [
+    {
+      "id": "d65c0332-3764-4c89-84bd-b1a4e7278ad7",
+      "title": "Kagurabachi",
+      "cover": "https://uploads.mangadex.org/covers/d65c0332-3764-4c89-84bd-b1a4e7278ad7/934df4ff-9e5c-4ad1-9e4d-32d2f1750ec2.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "5de941bb-4d52-4894-97d5-820d94ca6ff9",
+      "title": "SILLY PIGEONS 2",
+      "cover": "https://uploads.mangadex.org/covers/5de941bb-4d52-4894-97d5-820d94ca6ff9/d85d45e8-7399-4dc4-858d-6feea1fea59c.png.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "e0511fc5-c114-4447-824e-96cb3db37078",
+      "title": "Blue Box (Oneshot)",
+      "cover": "https://uploads.mangadex.org/covers/e0511fc5-c114-4447-824e-96cb3db37078/ecff763c-302d-4e80-81ad-8afbdd43aa3e.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
+    },
+    {
+      "id": "512cd78f-cbb8-460a-bafd-e8840c0f7c31",
+      "title": "Sword Art Online: Unital Ring",
+      "cover": "https://uploads.mangadex.org/covers/512cd78f-cbb8-460a-bafd-e8840c0f7c31/ca55cadb-356d-4d3b-b83c-1f1478a09ee6.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
     {
       "id": "61830b36-1712-4b7b-9421-f671e9ced6d3",
       "title": "تَعَلُم حب زميلتي القططية",
@@ -220,13 +248,6 @@
       "status": "ongoing"
     },
     {
-      "id": "5de941bb-4d52-4894-97d5-820d94ca6ff9",
-      "title": "SILLY PIGEONS 2",
-      "cover": "https://uploads.mangadex.org/covers/5de941bb-4d52-4894-97d5-820d94ca6ff9/d85d45e8-7399-4dc4-858d-6feea1fea59c.png.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
       "id": "baa95345-24fb-47a9-83e9-434ff671f968",
       "title": "خلف المتجر ادخن معك",
       "cover": "https://uploads.mangadex.org/covers/baa95345-24fb-47a9-83e9-434ff671f968/824f5cc2-d68c-4468-a6cc-9842785440be.png.256.jpg",
@@ -330,27 +351,6 @@
       "cover": "https://uploads.mangadex.org/covers/812f9696-048f-496d-9ed4-84c99345d1fb/4dcdd628-9195-4fa8-8079-50541ed60515.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
-    },
-    {
-      "id": "3d25d7da-893f-400e-9aeb-6163773c671a",
-      "title": "Delusion Telepathy",
-      "cover": "https://uploads.mangadex.org/covers/3d25d7da-893f-400e-9aeb-6163773c671a/0e6104af-8499-40cc-a8c3-6ebef89ccf94.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "completed"
-    },
-    {
-      "id": "3169544f-4b87-4a14-917b-f73600941f55",
-      "title": "Noa-Senpai is My Friend.",
-      "cover": "https://uploads.mangadex.org/covers/3169544f-4b87-4a14-917b-f73600941f55/9ead7eb9-9959-4353-8478-b56d121ad87c.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "c62b73e5-0cfb-4aef-9425-60393477ab6c",
-      "title": "Dragon Ball Kakumei (Doujinshi)",
-      "cover": "https://uploads.mangadex.org/covers/c62b73e5-0cfb-4aef-9425-60393477ab6c/f273e21d-926a-45ca-bd3f-5a223f9c3336.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "cancelled"
     }
   ]
 }
