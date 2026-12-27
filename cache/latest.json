@@ -1,11 +1,39 @@
 {
-  "updated_at": "2026-12-27T04:15:36.239585+00:00",
+  "updated_at": "2026-12-27T12:39:29.970085+00:00",
   "count": 50,
   "items": [
     {
-      "id": "61830b36-1712-4b7b-9421-f671e9ced6d3",
-      "title": "تَعَلُم حب زميلتي القططية",
-      "cover": "https://uploads.mangadex.org/covers/61830b36-1712-4b7b-9421-f671e9ced6d3/ce6d27a5-a1bb-42e0-96a9-c1405964d39d.jpg.256.jpg",
+      "id": "569963c5-6b0b-4f92-b561-e1304b78b0dc",
+      "title": "Bungo Stray Dogs: Wan!",
+      "cover": "https://uploads.mangadex.org/covers/569963c5-6b0b-4f92-b561-e1304b78b0dc/53839189-747f-451f-9803-150b428ea77b.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "baa95345-24fb-47a9-83e9-434ff671f968",
+      "title": "خلف المتجر ادخن معك",
+      "cover": "https://uploads.mangadex.org/covers/baa95345-24fb-47a9-83e9-434ff671f968/824f5cc2-d68c-4468-a6cc-9842785440be.png.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "512cd78f-cbb8-460a-bafd-e8840c0f7c31",
+      "title": "Sword Art Online: Unital Ring",
+      "cover": "https://uploads.mangadex.org/covers/512cd78f-cbb8-460a-bafd-e8840c0f7c31/ca55cadb-356d-4d3b-b83c-1f1478a09ee6.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "3bb0279f-a01d-4aa4-93e4-305800f4b83e",
+      "title": "أكاتسكي نو يونا",
+      "cover": "https://uploads.mangadex.org/covers/3bb0279f-a01d-4aa4-93e4-305800f4b83e/de0c2830-a9ed-4947-96e3-a3fed39efd0c.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
+    },
+    {
+      "id": "936f0ba5-ca65-4de4-99b1-528c02a4454d",
+      "title": "Hunter x Hunter - Digital Colored Comics",
+      "cover": "https://uploads.mangadex.org/covers/936f0ba5-ca65-4de4-99b1-528c02a4454d/128d80df-c5e4-4791-b3b7-08586e9db1b8.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
     },
@@ -13,6 +41,27 @@
       "id": "5de941bb-4d52-4894-97d5-820d94ca6ff9",
       "title": "SILLY PIGEONS 2",
       "cover": "https://uploads.mangadex.org/covers/5de941bb-4d52-4894-97d5-820d94ca6ff9/d85d45e8-7399-4dc4-858d-6feea1fea59c.png.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "908fe918-ee36-4858-b321-4ba7aadbc817",
+      "title": "فصل المانجا الدراسي الأخير",
+      "cover": "https://uploads.mangadex.org/covers/908fe918-ee36-4858-b321-4ba7aadbc817/40ab3a75-add8-46e0-8731-dc1630b6aa37.png.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "51c1e7cc-23f4-4a08-a961-c1ab75e2bb33",
+      "title": "عديمة التعبير كاشيوادا و مفرط التعبير اوتا",
+      "cover": "https://uploads.mangadex.org/covers/51c1e7cc-23f4-4a08-a961-c1ab75e2bb33/3bdea205-146a-460c-ae6e-7c2b27f762ed.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
+    },
+    {
+      "id": "61830b36-1712-4b7b-9421-f671e9ced6d3",
+      "title": "تَعَلُم حب زميلتي القططية",
+      "cover": "https://uploads.mangadex.org/covers/61830b36-1712-4b7b-9421-f671e9ced6d3/ce6d27a5-a1bb-42e0-96a9-c1405964d39d.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
     },
@@ -73,13 +122,6 @@
       "status": "completed"
     },
     {
-      "id": "baa95345-24fb-47a9-83e9-434ff671f968",
-      "title": "خلف المتجر ادخن معك",
-      "cover": "https://uploads.mangadex.org/covers/baa95345-24fb-47a9-83e9-434ff671f968/824f5cc2-d68c-4468-a6cc-9842785440be.png.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
       "id": "d422ddc8-eea3-4b0a-82a4-291bbd8c9285",
       "title": "أبناء عائلة شيونجي",
       "cover": "https://uploads.mangadex.org/covers/d422ddc8-eea3-4b0a-82a4-291bbd8c9285/7d10c230-104b-4550-b850-43ab520c1125.jpg.256.jpg",
@@ -106,13 +148,6 @@
       "cover": "https://uploads.mangadex.org/covers/e0511fc5-c114-4447-824e-96cb3db37078/ecff763c-302d-4e80-81ad-8afbdd43aa3e.jpg.256.jpg",
       "source": "mangadex",
       "status": "completed"
-    },
-    {
-      "id": "512cd78f-cbb8-460a-bafd-e8840c0f7c31",
-      "title": "Sword Art Online: Unital Ring",
-      "cover": "https://uploads.mangadex.org/covers/512cd78f-cbb8-460a-bafd-e8840c0f7c31/ca55cadb-356d-4d3b-b83c-1f1478a09ee6.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
     },
     {
       "id": "52ede55c-1584-4019-b85b-3902a423c3ab",
@@ -299,7 +334,7 @@
     {
       "id": "d7037b2a-874a-4360-8a7b-07f2899152fd",
       "title": "إيروما-كن في مدرسة الشياطين",
-      "cover": "https://uploads.mangadex.org/covers/d7037b2a-874a-4360-8a7b-07f2899152fd/8d06b66c-e874-4c19-839a-8ec45ed907a6.jpg.256.jpg",
+      "cover": "https://uploads.mangadex.org/covers/d7037b2a-874a-4360-8a7b-07f2899152fd/a9ed432f-5be5-497d-b3b3-4fb4b299038a.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
     },
@@ -314,41 +349,6 @@
       "id": "13284a00-4eff-4f6a-83df-7c34079ca443",
       "title": "Isshuukan Friends.",
       "cover": "https://uploads.mangadex.org/covers/13284a00-4eff-4f6a-83df-7c34079ca443/48c29c3a-4019-4ae3-a009-4b97628f3260.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "completed"
-    },
-    {
-      "id": "a97036e1-9279-4286-9a32-9242f24710bb",
-      "title": "Hallucination Meat",
-      "cover": "https://uploads.mangadex.org/covers/a97036e1-9279-4286-9a32-9242f24710bb/f66383b7-a3da-4418-b8b1-850e387bf558.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "849b1d52-f341-4d18-a136-660a932b0267",
-      "title": "HonoSuto!: Gouenji's Soliloquy",
-      "cover": "https://uploads.mangadex.org/covers/849b1d52-f341-4d18-a136-660a932b0267/b1dde606-e1de-4c8f-8c34-0cf8b72f1ea0.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "c4ca02fb-8378-433b-8049-fbbea5d25cba",
-      "title": "هايميا-سينباي حسناء مهيبة!",
-      "cover": "https://uploads.mangadex.org/covers/c4ca02fb-8378-433b-8049-fbbea5d25cba/7ab29404-0ebd-4862-ad4e-e4ea1ffe231f.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "0a580438-bc72-4503-940b-12a5da881b56",
-      "title": "أنتِ زهرة الحظ",
-      "cover": "https://uploads.mangadex.org/covers/0a580438-bc72-4503-940b-12a5da881b56/212957c6-e35e-4746-9e89-0e22f451e77a.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "completed"
-    },
-    {
-      "id": "fa85b2aa-370c-41c5-96ae-29b05c848f3d",
-      "title": "Innocent",
-      "cover": "https://uploads.mangadex.org/covers/fa85b2aa-370c-41c5-96ae-29b05c848f3d/3d562b75-ca28-4a65-87a9-2e3f73657456.jpg.256.jpg",
       "source": "mangadex",
       "status": "completed"
     }
