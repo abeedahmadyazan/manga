@@ -1,7 +1,133 @@
 {
-  "updated_at": "2026-12-28T15:32:57.630395+00:00",
+  "updated_at": "2026-12-29T01:28:47.142492+00:00",
   "count": 50,
   "items": [
+    {
+      "id": "1f43c858-c1a6-4dcd-8183-e017d4522949",
+      "title": "Romance of The Three Kingdoms",
+      "cover": "https://uploads.mangadex.org/covers/1f43c858-c1a6-4dcd-8183-e017d4522949/89f5ce79-8923-4047-ad4d-f410e6a8f51d.png.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
+    },
+    {
+      "id": "c4b36f15-4ee5-425f-a77d-c2e7cbb970d8",
+      "title": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
+      "cover": "https://uploads.mangadex.org/covers/c4b36f15-4ee5-425f-a77d-c2e7cbb970d8/e5c54f1b-6ea4-4dd2-ae6e-9d0e138d7c2e.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "12ac16ec-8894-420b-bc03-eade9340dfd8",
+      "title": "Trinity Seven - The 7 Magicians",
+      "cover": "https://uploads.mangadex.org/covers/12ac16ec-8894-420b-bc03-eade9340dfd8/a093eae6-712c-4305-8f33-d4b7f72eef17.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "0b094aab-0cfb-4837-a49b-7267bdb86bec",
+      "title": "Boruto: Two Blue Vortex",
+      "cover": "https://uploads.mangadex.org/covers/0b094aab-0cfb-4837-a49b-7267bdb86bec/baf472db-4658-46fb-8130-d4abdd43f171.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "a0a5528a-c4a8-4495-a966-6877c12856ba",
+      "title": "TRUMP",
+      "cover": "https://uploads.mangadex.org/covers/a0a5528a-c4a8-4495-a966-6877c12856ba/8cec91f3-ac76-460f-9d42-3d1b4163c0e3.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
+    },
+    {
+      "id": "22228a24-2dcc-4195-a5d8-357dd4a311f0",
+      "title": "Hibi wa Sugiredo Meshi Umashi",
+      "cover": "https://uploads.mangadex.org/covers/22228a24-2dcc-4195-a5d8-357dd4a311f0/61d7ae95-3933-48de-be3d-6c79d8d9b3d1.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "a08cd14f-68d4-4942-9305-2fe9d7d0339e",
+      "title": "The Apothecary is Gonna Make This Ragged Elf Happy",
+      "cover": "https://uploads.mangadex.org/covers/a08cd14f-68d4-4942-9305-2fe9d7d0339e/7524273a-a21c-40d8-b6dd-7fb9b0c4dc79.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "d89cfcf7-dcb4-4af7-8c95-330c2c6167d0",
+      "title": "عودة ملك الجثث",
+      "cover": "https://uploads.mangadex.org/covers/d89cfcf7-dcb4-4af7-8c95-330c2c6167d0/ecf61b0f-bb4b-4865-a7a4-9407abc1ba49.png.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "a07320a4-afcd-413a-a451-d69a448d0c28",
+      "title": "Usogui",
+      "cover": "https://uploads.mangadex.org/covers/a07320a4-afcd-413a-a451-d69a448d0c28/b74c8cce-42cd-4889-b75d-7944e63f9a14.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
+    },
+    {
+      "id": "d8a959f7-648e-4c8d-8f23-f1f3f8e129f3",
+      "title": "ون بنش مان",
+      "cover": "https://uploads.mangadex.org/covers/d8a959f7-648e-4c8d-8f23-f1f3f8e129f3/27b3803c-8e9b-4094-bb09-597906541a15.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "35924437-c801-4b80-b668-c893473d6344",
+      "title": "Isekai Harry Potter",
+      "cover": "https://uploads.mangadex.org/covers/35924437-c801-4b80-b668-c893473d6344/a51358ea-46b8-4852-8f3d-3ef09c08f2c2.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "8847f905-550d-4fe6-bcda-ac2b896789c7",
+      "title": "Golden Kamuy",
+      "cover": "https://uploads.mangadex.org/covers/8847f905-550d-4fe6-bcda-ac2b896789c7/e96cfe6d-7876-4558-b4bc-0930deb5060a.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
+    },
+    {
+      "id": "9661f9e7-3c6a-448f-9b1e-2c563ed1e5e9",
+      "title": "تاج الحكاية الخيالية",
+      "cover": "https://uploads.mangadex.org/covers/9661f9e7-3c6a-448f-9b1e-2c563ed1e5e9/bb9d92b7-e944-4f9f-ad18-da8083db1568.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
+    },
+    {
+      "id": "5de941bb-4d52-4894-97d5-820d94ca6ff9",
+      "title": "SILLY PIGEONS 2",
+      "cover": "https://uploads.mangadex.org/covers/5de941bb-4d52-4894-97d5-820d94ca6ff9/d85d45e8-7399-4dc4-858d-6feea1fea59c.png.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "84703c86-eb83-45ec-8fc5-f34a25115893",
+      "title": "Dai Dark",
+      "cover": "https://uploads.mangadex.org/covers/84703c86-eb83-45ec-8fc5-f34a25115893/09dec0df-53ba-4444-82a5-5b1ad17a7207.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "b5b21ca1-bba5-4b9a-8cd1-6248f731650b",
+      "title": "سجلات راغناروك",
+      "cover": "https://uploads.mangadex.org/covers/b5b21ca1-bba5-4b9a-8cd1-6248f731650b/669cdd50-5f60-4704-93bf-fc10adb75a03.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "fa85b2aa-370c-41c5-96ae-29b05c848f3d",
+      "title": "Innocent",
+      "cover": "https://uploads.mangadex.org/covers/fa85b2aa-370c-41c5-96ae-29b05c848f3d/3d562b75-ca28-4a65-87a9-2e3f73657456.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
+    },
+    {
+      "id": "3ad8d2f2-1afe-43da-a88b-0a790c64939e",
+      "title": "دَينُونَة ماريا",
+      "cover": "https://uploads.mangadex.org/covers/3ad8d2f2-1afe-43da-a88b-0a790c64939e/54ee1212-1e12-40e7-86e5-03dfccc1e2b7.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
     {
       "id": "ad75039d-686c-457f-b478-e56fc3b3c069",
       "title": "I Started Working a Housekeeping Job and Ended up Being Liked by the Family of the Most Beautiful Girl in School.",
@@ -122,13 +248,6 @@
       "status": "ongoing"
     },
     {
-      "id": "5de941bb-4d52-4894-97d5-820d94ca6ff9",
-      "title": "SILLY PIGEONS 2",
-      "cover": "https://uploads.mangadex.org/covers/5de941bb-4d52-4894-97d5-820d94ca6ff9/d85d45e8-7399-4dc4-858d-6feea1fea59c.png.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
       "id": "77296cee-0b74-415f-914d-6f29036d3906",
       "title": "مسرحية الجبل",
       "cover": "https://uploads.mangadex.org/covers/77296cee-0b74-415f-914d-6f29036d3906/4e294131-2033-4254-a1ee-d6186c4ddeb0.jpg.256.jpg",
@@ -146,13 +265,6 @@
       "id": "e18fe8c6-f6dc-4f05-8462-7b2083ff9a6c",
       "title": "يوميات الصيدلة",
       "cover": "https://uploads.mangadex.org/covers/e18fe8c6-f6dc-4f05-8462-7b2083ff9a6c/530a4ffb-87cb-4156-bdeb-61670532e20f.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "d89cfcf7-dcb4-4af7-8c95-330c2c6167d0",
-      "title": "عودة ملك الجثث",
-      "cover": "https://uploads.mangadex.org/covers/d89cfcf7-dcb4-4af7-8c95-330c2c6167d0/ecf61b0f-bb4b-4865-a7a4-9407abc1ba49.png.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
     },
@@ -237,118 +349,6 @@
       "id": "d78db808-93f7-498d-9368-e5767fd85057",
       "title": "Class 2-B Hero Destroyerz",
       "cover": "https://uploads.mangadex.org/covers/d78db808-93f7-498d-9368-e5767fd85057/65e516ed-7750-49fc-8af4-1ab88b129323.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "b8faa8ab-cb4e-416f-829d-d2a6042ba5ac",
-      "title": "Ikoku Nikki",
-      "cover": "https://uploads.mangadex.org/covers/b8faa8ab-cb4e-416f-829d-d2a6042ba5ac/0ca2f8bf-a33c-46cb-8730-cff51b148314.png.256.jpg",
-      "source": "mangadex",
-      "status": "completed"
-    },
-    {
-      "id": "858e2de7-afba-4096-9aa7-1fccac0119c9",
-      "title": "أستوعبها",
-      "cover": "https://uploads.mangadex.org/covers/858e2de7-afba-4096-9aa7-1fccac0119c9/2e42eef8-590f-47a5-aa9f-f4f4dd5e4cde.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "a460ab18-22c1-47eb-a08a-9ee85fe37ec8",
-      "title": "Bleach (Official Colored)",
-      "cover": "https://uploads.mangadex.org/covers/a460ab18-22c1-47eb-a08a-9ee85fe37ec8/7c8f9203-2b82-41f2-beb3-e7fb00e151e2.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "completed"
-    },
-    {
-      "id": "d422ddc8-eea3-4b0a-82a4-291bbd8c9285",
-      "title": "أبناء عائلة شيونجي",
-      "cover": "https://uploads.mangadex.org/covers/d422ddc8-eea3-4b0a-82a4-291bbd8c9285/7d10c230-104b-4550-b850-43ab520c1125.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "30f3ac69-21b6-45ad-a110-d011b7aaadaa",
-      "title": "Fly Me to The Moon",
-      "cover": "https://uploads.mangadex.org/covers/30f3ac69-21b6-45ad-a110-d011b7aaadaa/dec4d1c5-d2e0-4cdd-b4e2-c8243c9f4341.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "d65c0332-3764-4c89-84bd-b1a4e7278ad7",
-      "title": "Kagurabachi",
-      "cover": "https://uploads.mangadex.org/covers/d65c0332-3764-4c89-84bd-b1a4e7278ad7/934df4ff-9e5c-4ad1-9e4d-32d2f1750ec2.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "e0511fc5-c114-4447-824e-96cb3db37078",
-      "title": "Blue Box (Oneshot)",
-      "cover": "https://uploads.mangadex.org/covers/e0511fc5-c114-4447-824e-96cb3db37078/ecff763c-302d-4e80-81ad-8afbdd43aa3e.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "completed"
-    },
-    {
-      "id": "52ede55c-1584-4019-b85b-3902a423c3ab",
-      "title": "FAIRY TAIL: 100 Years Quest",
-      "cover": "https://uploads.mangadex.org/covers/52ede55c-1584-4019-b85b-3902a423c3ab/5ba596bb-15d2-486e-9805-5d4350a74cba.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "356de811-ae92-48f1-b93b-cfdf0f8d02e4",
-      "title": "بما أننا نرسم الآن",
-      "cover": "https://uploads.mangadex.org/covers/356de811-ae92-48f1-b93b-cfdf0f8d02e4/e937d18d-29f7-4308-97e7-b364c3dbd32f.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "e78a489b-6632-4d61-b00b-5206f5b8b22b",
-      "title": "ذلك الوقت الذي تجسدت فيه كسلايم",
-      "cover": "https://uploads.mangadex.org/covers/e78a489b-6632-4d61-b00b-5206f5b8b22b/420ec3c0-2dab-47f2-8f9e-a9e0c3faf16d.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "a2c1d849-af05-4bbc-b2a7-866ebb10331f",
-      "title": "One Piece (Official Colored)",
-      "cover": "https://uploads.mangadex.org/covers/a2c1d849-af05-4bbc-b2a7-866ebb10331f/da0341d8-5526-452c-8bd3-dc8e3cd89f99.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "4141c5dc-c525-4df5-afd7-cc7d192a832f",
-      "title": "Blue Lock",
-      "cover": "https://uploads.mangadex.org/covers/4141c5dc-c525-4df5-afd7-cc7d192a832f/617e530b-aed4-4825-a05a-75c656429d1f.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "f5c25341-d6ff-4585-8548-3a48fc7654d9",
-      "title": "Akira Failing in Love",
-      "cover": "https://uploads.mangadex.org/covers/f5c25341-d6ff-4585-8548-3a48fc7654d9/d2d186f1-2c34-48b4-9993-0019e3e5a1fc.png.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "35924437-c801-4b80-b668-c893473d6344",
-      "title": "Isekai Harry Potter",
-      "cover": "https://uploads.mangadex.org/covers/35924437-c801-4b80-b668-c893473d6344/a51358ea-46b8-4852-8f3d-3ef09c08f2c2.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "db692d58-4b13-4174-ae8c-30c515c0689c",
-      "title": "القناص",
-      "cover": "https://uploads.mangadex.org/covers/db692d58-4b13-4174-ae8c-30c515c0689c/1d8757ea-411c-4045-96fc-79002c61af55.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "hiatus"
-    },
-    {
-      "id": "a1c7c817-4e59-43b7-9365-09675a149a6f",
-      "title": "ون بيس",
-      "cover": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/5d86f87d-c96b-492b-a184-1aa775b3a1a3.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
     }
