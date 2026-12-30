@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-30T04:54:04.252162+00:00",
+  "updated_at": "2026-12-30T13:39:33.419805+00:00",
   "count": 50,
   "items": [
+    {
+      "id": "d7037b2a-874a-4360-8a7b-07f2899152fd",
+      "title": "إيروما-كن في مدرسة الشياطين",
+      "cover": "https://uploads.mangadex.org/covers/d7037b2a-874a-4360-8a7b-07f2899152fd/a9ed432f-5be5-497d-b3b3-4fb4b299038a.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "88949f72-43b8-48af-94a0-dc639e44be07",
+      "title": "On and Off: Work-Life Imbalance",
+      "cover": "https://uploads.mangadex.org/covers/88949f72-43b8-48af-94a0-dc639e44be07/c811d441-5124-4bae-8cd5-3d9c28228f93.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
     {
       "id": "85a99758-de39-471e-9f6d-800547f53d0a",
       "title": "Tougen Anki: Legend of the Cursed Blood",
@@ -335,20 +349,6 @@
       "id": "141609b6-cf86-4266-904c-6648f389cdc9",
       "title": "RuriDragon",
       "cover": "https://uploads.mangadex.org/covers/141609b6-cf86-4266-904c-6648f389cdc9/65610cf6-efb8-4e05-bbd5-a264bba4f074.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "f6ce20ca-73c3-4fdd-9367-e2901fca780e",
-      "title": "ويلات الزمان",
-      "cover": "https://uploads.mangadex.org/covers/f6ce20ca-73c3-4fdd-9367-e2901fca780e/fbf55840-15be-4ebd-86fc-4af2fa0368f7.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "ea0e7020-2b2f-4f17-9251-fee3632dc135",
-      "title": "My Yandere Girlfriend Lurks in the Dungeon and Kills Me Over and Over Again",
-      "cover": "https://uploads.mangadex.org/covers/ea0e7020-2b2f-4f17-9251-fee3632dc135/4979315b-7bbd-4d17-9e61-d49f07d1245d.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
     }
