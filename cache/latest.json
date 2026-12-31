@@ -1,11 +1,60 @@
 {
-  "updated_at": "2026-12-31T04:57:50.986986+00:00",
+  "updated_at": "2026-12-31T13:52:47.522646+00:00",
   "count": 50,
   "items": [
+    {
+      "id": "d78db808-93f7-498d-9368-e5767fd85057",
+      "title": "Class 2-B Hero Destroyerz",
+      "cover": "https://uploads.mangadex.org/covers/d78db808-93f7-498d-9368-e5767fd85057/65e516ed-7750-49fc-8af4-1ab88b129323.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "4052eaa7-966e-43c8-9b28-d7a79052ca1b",
+      "title": "The Elder Sister-like One",
+      "cover": "https://uploads.mangadex.org/covers/4052eaa7-966e-43c8-9b28-d7a79052ca1b/cf7b5c20-6428-4d39-819f-8597f477608d.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "hiatus"
+    },
+    {
+      "id": "b397efc4-e5e0-40e3-99b9-65b2838650ed",
+      "title": "Bungo Stray Dogs Gaiden - Ayatsuji Yukito VS. Kyougoku Natsuhiko",
+      "cover": "https://uploads.mangadex.org/covers/b397efc4-e5e0-40e3-99b9-65b2838650ed/efbb9d0b-0981-4d2e-a36a-18f7756bfc7f.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
     {
       "id": "c4ca02fb-8378-433b-8049-fbbea5d25cba",
       "title": "هايميا-سينباي حسناء مهيبة!",
       "cover": "https://uploads.mangadex.org/covers/c4ca02fb-8378-433b-8049-fbbea5d25cba/7ab29404-0ebd-4862-ad4e-e4ea1ffe231f.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "77c4966f-ead7-45bb-87e0-9ac618b11e8e",
+      "title": "Kunon the Sorcerer Can See",
+      "cover": "https://uploads.mangadex.org/covers/77c4966f-ead7-45bb-87e0-9ac618b11e8e/2e3a51e3-0578-456e-802e-fae9da66182c.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "d7037b2a-874a-4360-8a7b-07f2899152fd",
+      "title": "إيروما-كن في مدرسة الشياطين",
+      "cover": "https://uploads.mangadex.org/covers/d7037b2a-874a-4360-8a7b-07f2899152fd/a9ed432f-5be5-497d-b3b3-4fb4b299038a.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "244c9d4f-e5fb-4590-9b96-4da191977b33",
+      "title": "Skip and Loafer",
+      "cover": "https://uploads.mangadex.org/covers/244c9d4f-e5fb-4590-9b96-4da191977b33/927b550f-516f-4600-a59f-82f2e2f4fb39.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "356de811-ae92-48f1-b93b-cfdf0f8d02e4",
+      "title": "بما أننا نرسم الآن",
+      "cover": "https://uploads.mangadex.org/covers/356de811-ae92-48f1-b93b-cfdf0f8d02e4/e937d18d-29f7-4308-97e7-b364c3dbd32f.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
     },
@@ -129,13 +178,6 @@
       "status": "completed"
     },
     {
-      "id": "d7037b2a-874a-4360-8a7b-07f2899152fd",
-      "title": "إيروما-كن في مدرسة الشياطين",
-      "cover": "https://uploads.mangadex.org/covers/d7037b2a-874a-4360-8a7b-07f2899152fd/a9ed432f-5be5-497d-b3b3-4fb4b299038a.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
       "id": "baa95345-24fb-47a9-83e9-434ff671f968",
       "title": "خلف المتجر ادخن معك",
       "cover": "https://uploads.mangadex.org/covers/baa95345-24fb-47a9-83e9-434ff671f968/824f5cc2-d68c-4468-a6cc-9842785440be.png.256.jpg",
@@ -206,13 +248,6 @@
       "status": "ongoing"
     },
     {
-      "id": "77c4966f-ead7-45bb-87e0-9ac618b11e8e",
-      "title": "Kunon the Sorcerer Can See",
-      "cover": "https://uploads.mangadex.org/covers/77c4966f-ead7-45bb-87e0-9ac618b11e8e/2e3a51e3-0578-456e-802e-fae9da66182c.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
       "id": "c37d93a8-9c50-49b3-bd71-143937f4288e",
       "title": "Gantz: E",
       "cover": "https://uploads.mangadex.org/covers/c37d93a8-9c50-49b3-bd71-143937f4288e/c8755224-2f04-4185-876c-9520ae2009d5.jpg.256.jpg",
@@ -260,13 +295,6 @@
       "cover": "https://uploads.mangadex.org/covers/1f43c858-c1a6-4dcd-8183-e017d4522949/89f5ce79-8923-4047-ad4d-f410e6a8f51d.png.256.jpg",
       "source": "mangadex",
       "status": "completed"
-    },
-    {
-      "id": "244c9d4f-e5fb-4590-9b96-4da191977b33",
-      "title": "Skip and Loafer",
-      "cover": "https://uploads.mangadex.org/covers/244c9d4f-e5fb-4590-9b96-4da191977b33/927b550f-516f-4600-a59f-82f2e2f4fb39.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
     },
     {
       "id": "c4b36f15-4ee5-425f-a77d-c2e7cbb970d8",
@@ -321,34 +349,6 @@
       "id": "d8a959f7-648e-4c8d-8f23-f1f3f8e129f3",
       "title": "ون بنش مان",
       "cover": "https://uploads.mangadex.org/covers/d8a959f7-648e-4c8d-8f23-f1f3f8e129f3/27b3803c-8e9b-4094-bb09-597906541a15.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "35924437-c801-4b80-b668-c893473d6344",
-      "title": "Isekai Harry Potter",
-      "cover": "https://uploads.mangadex.org/covers/35924437-c801-4b80-b668-c893473d6344/a51358ea-46b8-4852-8f3d-3ef09c08f2c2.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "8847f905-550d-4fe6-bcda-ac2b896789c7",
-      "title": "Golden Kamuy",
-      "cover": "https://uploads.mangadex.org/covers/8847f905-550d-4fe6-bcda-ac2b896789c7/e96cfe6d-7876-4558-b4bc-0930deb5060a.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "completed"
-    },
-    {
-      "id": "9661f9e7-3c6a-448f-9b1e-2c563ed1e5e9",
-      "title": "تاج الحكاية الخيالية",
-      "cover": "https://uploads.mangadex.org/covers/9661f9e7-3c6a-448f-9b1e-2c563ed1e5e9/bb9d92b7-e944-4f9f-ad18-da8083db1568.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "completed"
-    },
-    {
-      "id": "84703c86-eb83-45ec-8fc5-f34a25115893",
-      "title": "Dai Dark",
-      "cover": "https://uploads.mangadex.org/covers/84703c86-eb83-45ec-8fc5-f34a25115893/09dec0df-53ba-4444-82a5-5b1ad17a7207.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
     }
