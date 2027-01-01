@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-31T23:09:07.067553+00:00",
+  "updated_at": "2027-01-01T05:19:25.493389+00:00",
   "count": 50,
   "items": [
+    {
+      "id": "5de941bb-4d52-4894-97d5-820d94ca6ff9",
+      "title": "SILLY PIGEONS 2",
+      "cover": "https://uploads.mangadex.org/covers/5de941bb-4d52-4894-97d5-820d94ca6ff9/d85d45e8-7399-4dc4-858d-6feea1fea59c.png.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "334019e1-18bb-4ac0-b35c-0e8efb1e481c",
+      "title": "JoJo’s Bizarre Adventure, Part 9: The JoJoLands - Digital Colored Comics",
+      "cover": "https://uploads.mangadex.org/covers/334019e1-18bb-4ac0-b35c-0e8efb1e481c/530583f4-80ad-4f37-92d9-441b225c9785.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "35924437-c801-4b80-b668-c893473d6344",
+      "title": "Isekai Harry Potter",
+      "cover": "https://uploads.mangadex.org/covers/35924437-c801-4b80-b668-c893473d6344/a51358ea-46b8-4852-8f3d-3ef09c08f2c2.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
+    {
+      "id": "88949f72-43b8-48af-94a0-dc639e44be07",
+      "title": "On and Off: Work-Life Imbalance",
+      "cover": "https://uploads.mangadex.org/covers/88949f72-43b8-48af-94a0-dc639e44be07/c811d441-5124-4bae-8cd5-3d9c28228f93.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "ongoing"
+    },
     {
       "id": "b5b21ca1-bba5-4b9a-8cd1-6248f731650b",
       "title": "سجلات راغناروك",
@@ -143,13 +171,6 @@
       "status": "ongoing"
     },
     {
-      "id": "5de941bb-4d52-4894-97d5-820d94ca6ff9",
-      "title": "SILLY PIGEONS 2",
-      "cover": "https://uploads.mangadex.org/covers/5de941bb-4d52-4894-97d5-820d94ca6ff9/d85d45e8-7399-4dc4-858d-6feea1fea59c.png.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
       "id": "b4c93297-b32f-4f90-b619-55456a38b0aa",
       "title": "More than a Married Couple, but Not Lovers",
       "cover": "https://uploads.mangadex.org/covers/b4c93297-b32f-4f90-b619-55456a38b0aa/dd1804e7-56a5-4beb-90ac-d573dee7f1d1.jpg.256.jpg",
@@ -232,13 +253,6 @@
       "cover": "https://uploads.mangadex.org/covers/9aa3ca66-b1d0-4cc5-aec7-66990f026b78/b50bde05-79d5-4f8b-a345-85d3d205396d.jpg.256.jpg",
       "source": "mangadex",
       "status": "completed"
-    },
-    {
-      "id": "88949f72-43b8-48af-94a0-dc639e44be07",
-      "title": "On and Off: Work-Life Imbalance",
-      "cover": "https://uploads.mangadex.org/covers/88949f72-43b8-48af-94a0-dc639e44be07/c811d441-5124-4bae-8cd5-3d9c28228f93.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
     },
     {
       "id": "0a580438-bc72-4503-940b-12a5da881b56",
@@ -337,20 +351,6 @@
       "cover": "https://uploads.mangadex.org/covers/4242c6d3-4ee4-4b0b-9ca0-23bd57952805/c0df0d1a-d8a2-4fb9-844e-8e128bb81c67.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
-    },
-    {
-      "id": "47e5c76d-1420-4bfa-a973-90524c9d6f13",
-      "title": "Pokémon SPECIAL",
-      "cover": "https://uploads.mangadex.org/covers/47e5c76d-1420-4bfa-a973-90524c9d6f13/8f7805ff-886b-4b58-b8c1-b0c35b501c53.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "ongoing"
-    },
-    {
-      "id": "d00bd104-d9b2-4ee9-a088-b5065d1c406a",
-      "title": "A Certain Scientific Railgun",
-      "cover": "https://uploads.mangadex.org/covers/d00bd104-d9b2-4ee9-a088-b5065d1c406a/47e96623-5363-4de2-908c-c649c31bba92.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "completed"
     }
   ]
 }

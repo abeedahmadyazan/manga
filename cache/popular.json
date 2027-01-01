@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:09:07.067553+00:00",
+  "updated_at": "2027-01-01T05:19:25.493389+00:00",
   "count": 50,
   "items": [
     {
@@ -94,18 +94,18 @@
       "status": "ongoing"
     },
     {
-      "id": "c52b2ce3-7f95-469c-96b0-479524fb7a1a",
-      "title": "جوجوتسو كايسن",
-      "cover": "https://uploads.mangadex.org/covers/c52b2ce3-7f95-469c-96b0-479524fb7a1a/6d9134b2-21ea-4d02-ac2b-7c0d1c6a2aaa.jpg.256.jpg",
-      "source": "mangadex",
-      "status": "completed"
-    },
-    {
       "id": "e18fe8c6-f6dc-4f05-8462-7b2083ff9a6c",
       "title": "يوميات الصيدلة",
       "cover": "https://uploads.mangadex.org/covers/e18fe8c6-f6dc-4f05-8462-7b2083ff9a6c/530a4ffb-87cb-4156-bdeb-61670532e20f.jpg.256.jpg",
       "source": "mangadex",
       "status": "ongoing"
+    },
+    {
+      "id": "c52b2ce3-7f95-469c-96b0-479524fb7a1a",
+      "title": "جوجوتسو كايسن",
+      "cover": "https://uploads.mangadex.org/covers/c52b2ce3-7f95-469c-96b0-479524fb7a1a/6d9134b2-21ea-4d02-ac2b-7c0d1c6a2aaa.jpg.256.jpg",
+      "source": "mangadex",
+      "status": "completed"
     },
     {
       "id": "a1c7c817-4e59-43b7-9365-09675a149a6f",
